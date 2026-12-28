@@ -1,3 +1,8 @@
+// @value temperature "Temperature" centi_celsius
+// @case "01030200ebf80b" 2350
+// @case "01030200eaf80b" null
+// @case "" null
+
 #include "DeviceSamples.h"
 #include "Rs485Temperature.h"
 
