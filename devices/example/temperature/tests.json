@@ -1,0 +1,14 @@
+[
+  {
+    "hex": "01030200ebf80b",
+    "expected": 2350
+  },
+  {
+    "hex": "01030200eaf80b",
+    "expected": null
+  },
+  {
+    "hex": "",
+    "expected": null
+  }
+]
